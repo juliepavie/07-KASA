@@ -1,0 +1,14 @@
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 40px;
+    padding: 40px;
+    background-color: #f6f6f6;
+    border-radius: 25px;
+    margin-top: 40px;
+}
+
+.cards-grid .card {
+    max-width: none;
+    margin: 0;
+}
