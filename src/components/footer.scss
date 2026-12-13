@@ -1,0 +1,25 @@
+.site-footer {
+    margin-top: 48px;
+    min-height: 209px;
+    box-sizing: border-box;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 28px;
+    background-color: #000;
+    color: #fff;
+    text-align: center;
+}
+
+.footer-logo {
+    width: 122px;
+    height: auto;
+    filter:brightness(0) invert(1);
+}
+
+.site-footer p {
+    margin: 0;
+    font-size: 14px;
+}

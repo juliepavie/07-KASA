@@ -8,7 +8,7 @@ export default function Home() {
 
 
     return (
-        <main>
+        <main className="home-page">
             <Banner title="Chez vous, partout et ailleurs" />
             <div className="cards-grid">
                 {logements.map((logement) => (
