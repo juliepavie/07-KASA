@@ -9,15 +9,26 @@
     place-items: center;
     text-align: center;
     margin-top: 40px;
-    background:
-        linear-gradient(#0008, #0008),
-        url("../assets/banner-home.jpg") center/cover no-repeat;
+    position:relative;
+    overflow: hidden;
 }
+
+.banner-img {
+    position:absolute;
+    inset:0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+
+}
+   
 
 .banner h1 {
     margin: 0;
     color:white;
     font-size: clamp(24px, 4vw, 48px);
+    position: relative;
+    z-index: 1;
 }
 
 .banner-about {
@@ -25,9 +36,8 @@
     box-sizing: border-box;
     margin-inline: auto;
     margin-top: 0px;
+}
 
-    background:
-        linear-gradient(#0005, #0005),
-        url("../assets/banner-about.jpg") center/cover no-repeat;
-
+.home-page .banner-img {
+    filter: brightness(0.5);
 }

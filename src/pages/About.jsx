@@ -1,12 +1,13 @@
 import Collapse from "../components/Collapse.jsx";
 import "../components/about.scss";
 import Banner from "../components/Banner.jsx";
+import bannerAbout from "../assets/banner-about.jpg";
 
 
 export default function About() {
     return (
         <main className="about-page">
-            <Banner variant="about" />
+            <Banner image={bannerAbout} />
             <div className="about-collapses">
 
                 <Collapse
