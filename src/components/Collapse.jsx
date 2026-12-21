@@ -16,7 +16,7 @@ function Collapse(props) {
            </button>
          
            <div className="collapse-content" data-open={isOpen} aria-hidden={!isOpen}>
-            <p>{props.content}</p>
+            <div>{props.content}</div>
               </div>
         </section>
     );
