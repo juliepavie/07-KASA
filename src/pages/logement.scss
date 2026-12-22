@@ -69,3 +69,20 @@
     object-fit: cover;
     border-radius: 50%;
 }
+
+.logement-hote-note {
+    display: grid;
+    justify-items:end ;
+    gap: 8px;
+}
+
+.logement-note {
+    display: flex;
+    gap: 8px;
+    font-size: 24px;
+    color: #e3e3e3;
+}
+
+.logement-note .etoile-active {
+    color: #ff6060;
+}
