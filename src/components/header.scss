@@ -25,3 +25,20 @@
 .site-nav a.active {
     text-decoration: underline;
 }
+
+@media (max-width: 767px) {
+
+    .logo {
+        width: 145px;
+        height: auto;
+    }
+
+    .site-nav a {
+        font-size: 12px;
+        white-space: nowrap;
+        text-transform: uppercase;
+    }
+
+
+
+}
