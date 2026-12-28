@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import { useParams } from "react-router";
 import logements from "../data/logements.json";
 import NotFound from "./NotFound.jsx";
@@ -7,16 +8,47 @@ import Collapse from "../components/Collapse.jsx"
 function Logement() {
     const { id } = useParams();
     const logement = logements.find((logement) => logement.id === id);
-
+    const [carousel, setCarousel] = useState({ id, index: 0 });
+    
     if (!logement) {
         return <NotFound />;
     }
+
+    const { pictures } = logement;
+    const imageCarousel = carousel.id === id ? carousel.index : 0;
+
+    const handleNextImage = () => {
+        setCarousel((prev) => {
+            const prevIndex = prev.id === id ? prev.index : 0;
+            return { id, index: (prevIndex + 1) % pictures.length };
+        });
+    };
+
+    const handlePrevImage = () => {
+        setCarousel((prev) => {
+            const prevIndex = prev.id === id ? prev.index : 0;
+            return { id, index: prevIndex === 0 ? pictures.length - 1 : prevIndex - 1 };
+        });
+    };
 
     const note = Number(logement.rating);
 
     return (
         <div className="logement-page">
-            <img className="logement-photo" src={logement.pictures[0]} alt={logement.title} />
+            <div className="carousel">
+                <img className="logement-photo" src={pictures[imageCarousel]} alt={logement.title} />
+                {(pictures.length > 1) &&
+                    <>
+                    <button className="carousel__prev btn-slide" onClick={handlePrevImage}>
+                        Prev
+                    </button>
+                    <button className="carousel__next btn-slide" onClick={handleNextImage}>
+                        Next
+                    </button>
+                    <p className="count">{imageCarousel + 1} / {pictures.length}</p>
+                    </>
+                }
+            </div>
 
 
             <div className="logement-infos">
