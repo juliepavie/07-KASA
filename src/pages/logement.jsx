@@ -39,11 +39,16 @@ function Logement() {
                 <img className="logement-photo" src={pictures[imageCarousel]} alt={logement.title} />
                 {(pictures.length > 1) &&
                     <>
-                    <button className="carousel__prev btn-slide" onClick={handlePrevImage}>
-                        Prev
+                    <button className="carousel__prev btn-slide" 
+                            onClick={handlePrevImage}
+                            aria-label="Image précédente">
+                        &#10094;
                     </button>
-                    <button className="carousel__next btn-slide" onClick={handleNextImage}>
-                        Next
+
+                    <button className="carousel__next btn-slide" 
+                            onClick={handleNextImage}
+                            aria-label="Image suivante">
+                       &#10095;
                     </button>
                     <p className="count">{imageCarousel + 1} / {pictures.length}</p>
                     </>
