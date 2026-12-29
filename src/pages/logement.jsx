@@ -1,7 +1,6 @@
 import { useState } from 'react';
-import { useParams } from "react-router";
+import { useParams, Navigate } from "react-router";
 import logements from "../data/logements.json";
-import NotFound from "./NotFound.jsx";
 import "./logement.scss";
 import Collapse from "../components/Collapse.jsx"
 
@@ -11,7 +10,7 @@ function Logement() {
     const [carousel, setCarousel] = useState({ id, index: 0 });
     
     if (!logement) {
-        return <NotFound />;
+        return <Navigate to="/404" replace/>;
     }
 
     const { pictures } = logement;
