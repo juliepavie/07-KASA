@@ -12,4 +12,19 @@
     background-color:white;
     color:#222;
 }
+
+@media (max-width: 767px) {
+    .about-page .banner {
+        width: calc(100% - 40px);
+        min-height: 111px;
+        margin-top: 20px;
+        border-radius: 10px;
+    }
+
+    .about-collapses {
+        width: calc(100% - 40px);
+        margin: 20px auto;
+        gap:20px;
+    }
+}
     

@@ -23,3 +23,15 @@
     margin: 0;
     font-size: 14px;
 }
+
+@media (max-width: 767px) {
+    footer p{
+        max-width: 120px;
+        margin-inline: auto;
+        text-align: center;
+    }
+
+    .site-footer{
+        gap:20px;
+    }
+}

@@ -20,3 +20,17 @@
    background-color: white;
    padding-bottom: 40px;
 }
+
+@media (max-width: 767px) {
+    .cards-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 20px;
+        padding: 0;
+        background: transparent;
+    }
+
+    .cards-grid .card {
+        height: 255px;
+        aspect-ratio: auto;
+    }
+}

@@ -7,7 +7,7 @@ function Footer() {
     return (
         <footer className="site-footer">
             <img  className="footer-logo" src={logokasa} alt="Logo Kasa" />
-            <p>&copy; 2020 Kasa.All rights reserved</p>
+            <p>&copy; 2020 Kasa. All rights reserved</p>
         </footer>
     );
 }
